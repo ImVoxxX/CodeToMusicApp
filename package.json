@@ -1,0 +1,30 @@
+{
+  "name": "code-to-music",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compile source code into music. @babel/parser AST -> pentatonic mapping -> Tone.js synthesis.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.24.7",
+    "@codemirror/lang-javascript": "^6.2.2",
+    "@codemirror/theme-one-dark": "^6.1.2",
+    "@codemirror/view": "^6.28.0",
+    "@uiw/react-codemirror": "^4.22.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tone": "^14.8.49"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.1"
+  }
+}

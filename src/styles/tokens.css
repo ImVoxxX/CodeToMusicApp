@@ -1,0 +1,59 @@
+:root {
+  /* Surfaces */
+  --bg-deepest: #050608;
+  --bg-base: #0a0b0e;
+  --bg-elev-1: #0f1115;
+  --bg-elev-2: #12141a;
+  --bg-card: #161922;
+
+  /* Borders */
+  --border-subtle: #1b1f29;
+  --border-default: #262d3a;
+  --border-strong: #3a4252;
+
+  /* Text */
+  --text-primary: #e6e9f0;
+  --text-secondary: #9aa3b2;
+  --text-muted: #5a6273;
+  --text-dim: #4a5161;
+
+  /* Stage accents */
+  --stage-parser: #8b7cf6;
+  --stage-mapper: #34d399;
+  --stage-synth: #f59e0b;
+  --stage-output: #22d3ee;
+  --stage-error: #ef4444;
+
+  /* Stage backgrounds */
+  --stage-parser-bg: #1a1638;
+  --stage-mapper-bg: #06201a;
+  --stage-synth-bg: #1f1306;
+  --stage-output-bg: #06202a;
+
+  /* Typography */
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-base: 13px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Shadows */
+  --glow-output: 0 0 24px rgba(34, 211, 238, 0.35);
+  --glow-synth: 0 0 24px rgba(245, 158, 11, 0.3);
+}
