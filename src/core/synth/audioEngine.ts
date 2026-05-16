@@ -54,7 +54,7 @@ export class AudioEngine {
       } catch {
         // Skip malformed note silently — keeps playback resilient to weird AST shapes
       }
-    }, score.notes.map(n => [n.time, n] as [number, MusicNote]));
+    }, score.notes);
 
     this.part.start(0);
 
